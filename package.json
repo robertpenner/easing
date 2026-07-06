@@ -1,0 +1,130 @@
+{
+  "name": "@penner/easing",
+  "version": "0.3.0",
+  "description": "Modern TypeScript implementations of the classic Penner easing functions with physics-based parameters",
+  "keywords": [
+    "animation",
+    "back",
+    "bounce",
+    "easing",
+    "elastic",
+    "motion",
+    "penner",
+    "physics",
+    "tree-shakeable",
+    "typescript"
+  ],
+  "homepage": "https://github.com/robertpenner/easing#readme",
+  "license": "MIT",
+  "author": "Robert Penner <robert@robertpenner.com> (https://robertpenner.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robertpenner/easing.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./back": {
+      "types": "./dist/back.d.ts",
+      "import": "./dist/back.js",
+      "require": "./dist/back.cjs"
+    },
+    "./bounce": {
+      "types": "./dist/bounce.d.ts",
+      "import": "./dist/bounce.js",
+      "require": "./dist/bounce.cjs"
+    },
+    "./circular": {
+      "types": "./dist/circular.d.ts",
+      "import": "./dist/circular.js",
+      "require": "./dist/circular.cjs"
+    },
+    "./exponential": {
+      "types": "./dist/exponential.d.ts",
+      "import": "./dist/exponential.js",
+      "require": "./dist/exponential.cjs"
+    },
+    "./flex": {
+      "types": "./dist/flex.d.ts",
+      "import": "./dist/flex.js",
+      "require": "./dist/flex.cjs"
+    },
+    "./force": {
+      "types": "./dist/force.d.ts",
+      "import": "./dist/force.js",
+      "require": "./dist/force.cjs"
+    },
+    "./linear": {
+      "types": "./dist/linear.d.ts",
+      "import": "./dist/linear.js",
+      "require": "./dist/linear.cjs"
+    },
+    "./power": {
+      "types": "./dist/power.d.ts",
+      "import": "./dist/power.js",
+      "require": "./dist/power.cjs"
+    },
+    "./sine": {
+      "types": "./dist/sine.d.ts",
+      "import": "./dist/sine.js",
+      "require": "./dist/sine.cjs"
+    },
+    "./smoothstep": {
+      "types": "./dist/smoothstep.d.ts",
+      "import": "./dist/smoothstep.js",
+      "require": "./dist/smoothstep.cjs"
+    },
+    "./spring": {
+      "types": "./dist/spring.d.ts",
+      "import": "./dist/spring.js",
+      "require": "./dist/spring.cjs"
+    },
+    "./superellipse": {
+      "types": "./dist/superellipse.d.ts",
+      "import": "./dist/superellipse.js",
+      "require": "./dist/superellipse.cjs"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsgo --noEmit",
+    "lint:scripts": "eslint ./src --ext .ts",
+    "format:scripts": "oxfmt \"./src/**/*.{js,jsx,ts,tsx,css,json,jsonc}\"",
+    "test": "npm run test:run",
+    "test:run": "vitest run",
+    "test:dot": "vitest run --reporter=dot",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@penner/fast-bezier-easing": "^0.0.3",
+    "@penner/smart-primitive": "^0.2.0"
+  },
+  "devDependencies": {
+    "fast-check": "^4.7.0",
+    "tsdown": "^0.21.8",
+    "typescript": "^5.8.3",
+    "vitest": "3.2.2",
+    "@typescript/native-preview": "^7.0.0-dev.20260421.2",
+    "oxfmt": "^0.45.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "bugs": "https://github.com/robertpenner/easing/issues"
+}
